@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "pack_format": 4,
+    "supported_formats": {
+      "min_inclusive": 4,
+      "max_inclusive": 64
+    },
+    "description": "§9Vanilla Frost+\nby Noxtor7171"
+  }
+}
+
